@@ -19,4 +19,4 @@ We aim for the project website ([index.html](index.html)) and documentation to f
 
 ## Reporting barriers
 
-If you hit an accessibility barrier, please [open an issue](https://github.com/SanTiwari07/PotHoleDetection/issues/new/choose) or email sanskartiwari.smt@gmail.com. We will respond within 14 days and work on a fix.
+If you hit an accessibility barrier, please [open an issue](https://github.com/SanTiwari07/PotHoleDetection/issues/new/choose). We will respond within 14 days and work on a fix.

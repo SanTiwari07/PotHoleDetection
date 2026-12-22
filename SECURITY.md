@@ -6,9 +6,9 @@ Only the latest commit on the `main` branch receives security fixes.
 
 ## Reporting a vulnerability
 
-Please do not open a public issue for security problems.
+Please do not disclose security problems publicly, including in issues, pull requests, or discussions, before a fix is available.
 
-Report privately using [GitHub private vulnerability reporting](https://github.com/SanTiwari07/PotHoleDetection/security/advisories/new), or email sanskartiwari.smt@gmail.com with:
+Report privately using [GitHub private vulnerability reporting](https://github.com/SanTiwari07/PotHoleDetection/security/advisories/new) with:
 
 - A description of the issue and its impact
 - Steps to reproduce (affected file, firmware version, or configuration)

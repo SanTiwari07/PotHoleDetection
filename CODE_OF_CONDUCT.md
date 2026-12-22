@@ -30,7 +30,7 @@ This Code of Conduct applies in all project spaces (issues, pull requests, discu
 
 ## Reporting
 
-Report violations privately to the maintainer at sanskartiwari.smt@gmail.com. All reports will be reviewed and investigated promptly and fairly, and the privacy of the reporter will be respected.
+Report violations privately to the maintainer using [GitHub's private reporting form](https://github.com/SanTiwari07/PotHoleDetection/security/advisories/new), with "Code of Conduct" in the title. All reports will be reviewed and investigated promptly and fairly, and the privacy of the reporter will be respected.
 
 ## Attribution
 
